@@ -5,6 +5,8 @@
 --title-font: #FFFFFFFF;
 --content-font: #153E59;
 --flavour-font: #04558C;
+--links-font: #68BBF2;
+--alternate-content: #A1D9FF;
 }
 header#heading{
 background-color: var(--secondary-colour);
@@ -20,10 +22,18 @@ padding: 40px;
 color: var(--title-font);
 font-family: "Verdana", sans-serif;
 font-size: clamp(1rem, 1.1vw, 1.2rem);
+text-align: center;
+}
+#footing ul{
+list-style-type: none;
+}
+#footing h3{
+text-indent: 1.5em;
 }
 nav#links{
 text-align: center;
 font-size: clamp(1rem, 1.1vw, 1.2rem);
+background-color: var(--flavour-font);
 }
 
 .content{
@@ -32,20 +42,64 @@ color: var(--content-font);
 font-family: "Georgia", serif;
 padding-bottom: 10em;
 font-size: clamp(1rem, 1.1vw, 1.2rem);
+margin: 2rem;
+line-height: 2rem;
+}
+.content p{
+margin-right: 10em;
+margin-left: 5em;
+}
+.alternateContent{
+background-color: var(--alternate-content);
+color: var(--content-font);
+font-family: "Georgia", serif;
+padding-bottom: 10em;
+font-size: clamp(1rem, 1.1vw, 1.2rem);
+margin: 2rem;
+line-height: 2rem;
+}
+.alternateContent p{
+margin-right: 10em;
+margin-left: 5em;
+}
+h2{
+padding-top: 1rem;
 }
 img{
 width: 20em;
+border-radius: 10em; 
 }
 .leftFloat{
 float: left;
 }
+.leftFloat figcaption{
+width: 20em;
+}
 .rightFloat{
 float: right;
 }
+.rightFloat figcaption{
+width: 20em;
+}
 span.flavour{
-color: var(flavour-font);
+color: var(--flavour-font);
 }
 h2{
 text-indent: 2em;
 font-size: clamp(2rem, 1.5vw, 1.2rem);
+}
+a:link{
+color: var(--links-font);
+text-decoration: none;
+}
+a:visited{
+color: var(--links-font);
+text-decoration: none;
+}
+a:hover{
+color: var(--links-font);
+}
+a:active{
+color: var(--links-font);
+text-decoration: none;
 }

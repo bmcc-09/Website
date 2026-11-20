@@ -1,0 +1,51 @@
+/* CSS Document */
+:root{
+--primary-colour: #D4EEFF;
+--secondary-colour: #04558C;
+--title-font: #FFFFFFFF;
+--content-font: #153E59;
+--flavour-font: #04558C;
+}
+header#heading{
+background-color: var(--secondary-colour);
+padding: 40px;
+color: var(--title-font);
+font-family: "Verdana", sans-serif;
+text-align: center;
+font-size: clamp(1.5rem, 2.5vw, 2.5rem);
+}
+footer#footing{
+background-color: var(--secondary-colour);
+padding: 40px;
+color: var(--title-font);
+font-family: "Verdana", sans-serif;
+font-size: clamp(1rem, 1.1vw, 1.2rem);
+}
+nav#links{
+text-align: center;
+font-size: clamp(1rem, 1.1vw, 1.2rem);
+}
+
+.content{
+background-color: var(--primary-colour);
+color: var(--content-font);
+font-family: "Georgia", serif;
+padding-bottom: 10em;
+font-size: clamp(1rem, 1.1vw, 1.2rem);
+}
+img{
+width: 20em;
+}
+.leftFloat{
+float: left;
+}
+.rightFloat{
+float: right;
+}
+span.flavour{
+color: var(flavour-font);
+}
+h2{
+text-indent: 2em;
+font-size: clamp(2rem, 1.5vw, 1.2rem);
+}
